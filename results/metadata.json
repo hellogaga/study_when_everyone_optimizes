@@ -1,0 +1,48 @@
+{
+  "area": "SE4",
+  "first_day": "2026-12-08",
+  "last_day": "2026-12-14",
+  "intervals": 672,
+  "energy_mwh": 140.0,
+  "portfolio": {
+    "households": 1000,
+    "daily_kwh": 20.0,
+    "flex_share": 0.3,
+    "max_kw": 3.0,
+    "correction": 0.8,
+    "max_shift_kwh": 4.0
+  },
+  "comparison_correction": 0.2,
+  "input_sha256": "c25c2d01f386a6bc18d0fdba52109ab598836416e090a54ba28c3830a0b8d193",
+  "config_sha256": "91849171f9476cd328be7899973af0e86e11fcec37579fe5e150113beb74b3f2",
+  "audit": {
+    "curves": {
+      "rows_verified": 101,
+      "max_absolute_error_eur": 4.547473508864641e-12,
+      "verified_columns": [
+        "optimizer_total_eur",
+        "non_optimizer_total_eur",
+        "combined_eur",
+        "gap_eur"
+      ]
+    },
+    "intraday_20": {
+      "rows_verified": 101,
+      "max_absolute_error_eur": 5.4569682106375694e-12,
+      "verified_columns": [
+        "optimizer_total_eur",
+        "non_optimizer_total_eur",
+        "combined_eur",
+        "gap_eur"
+      ]
+    }
+  },
+  "files": {
+    "optimization.csv": "2e3142448a79a33a36ebb46ffa7eabe31591b3654a34fea0382b2b30a8fde398",
+    "hourly.csv": "e5b7e68433c28e4779a1e4c51de25f10f34f3f669fbf15aa81917426f72db073",
+    "sensitivity.csv": "4751eaaffc5079187791f08b9a56b4e10140717a20a20d37a66c04ad6330ed44",
+    "curves.csv": "91e1b8d5897191f54e0a337c730fbbc387a1bb6869575430129778ee08e136fc",
+    "intraday_20.csv": "f94e2a5de8993785e73e3bb779a664fef1ec9e9c9e994a1d85b89d872827acc0",
+    "daily.csv": "826491f5b9963f0da71266f74fc75c2fc0f1bc98990858dad332976f5e950c53"
+  }
+}

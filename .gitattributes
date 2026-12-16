@@ -1,0 +1,4 @@
+* text=auto
+results/*.csv text eol=lf
+study.toml text eol=lf
+*.png binary

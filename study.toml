@@ -1,0 +1,7 @@
+households = 1000
+daily_kwh = 20.0
+flex_share = 0.30
+max_kw = 3.0
+# Daily energy moved to other quarter-hours per household, counted once.
+max_shift_kwh = 4.0
+correction = 0.8

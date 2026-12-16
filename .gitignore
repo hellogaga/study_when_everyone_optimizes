@@ -1,0 +1,28 @@
+# Keep market observations and hourly price series local.
+*.csv
+/market_data_SE4.csv
+/results/hourly.csv
+
+# Only the blank input template and aggregate simulation results belong in Git.
+!/market_data_SE4.example.csv
+!/results/curves.csv
+!/results/intraday_20.csv
+!/results/daily.csv
+!/results/optimization.csv
+!/results/sensitivity.csv
+*.parquet
+*.xlsx
+*.html
+outputs/
+data/
+private/
+.env*
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.DS_Store
+.vscode/
+.idea/
