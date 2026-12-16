@@ -1,3 +1,7 @@
+# Local working notes
+/AGENTS.md
+/prompt.md
+
 # Keep market observations and hourly price series local.
 *.csv
 /market_data_SE4.csv
